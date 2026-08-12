@@ -1,0 +1,30 @@
+Flask==3.0.0
+Flask-SQLAlchemy==3.1.1
+Flask-SocketIO==5.3.6
+Flask-CORS==4.0.0
+Flask-Limiter==3.5.0
+python-socketio==5.11.0
+eventlet==0.33.3
+
+# AI/ML
+numpy==1.26.2
+scikit-learn==1.3.2
+joblib==1.3.2
+
+# Data Processing
+pandas==2.1.3
+
+# GeoIP
+geoip2==4.8.0
+
+# Utilities
+python-dotenv==1.0.0
+Werkzeug==3.0.1
+requests==2.31.0
+
+# Monitoring
+psutil==5.9.6
+
+# MISSING - Add these:
+scapy==2.5.0        # used in packet_capture.py for real packet sniffing
+pickle5==1.0.2      # for AI model loading (Python 3.10 compat)
